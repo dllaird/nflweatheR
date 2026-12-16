@@ -1,0 +1,111 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:37:49Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 338370047,
+  "bounds": {
+    "minlat": 39.9035483,
+    "minlon": -75.1700274,
+    "maxlat": 39.9038431,
+    "maxlon": -75.1697924
+  },
+  "geometry": [
+    { "lat": 39.9038431, "lon": -75.1699677 },
+    { "lat": 39.9038205, "lon": -75.1697924 },
+    { "lat": 39.9035483, "lon": -75.1698520 },
+    { "lat": 39.9035709, "lon": -75.1700274 },
+    { "lat": 39.9038431, "lon": -75.1699677 }
+  ],
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 708050530,
+  "bounds": {
+    "minlat": 39.9001928,
+    "minlon": -75.1680020,
+    "maxlat": 39.9014109,
+    "maxlon": -75.1669157
+  },
+  "geometry": [
+    { "lat": 39.9012751, "lon": -75.1679323 },
+    { "lat": 39.9009932, "lon": -75.1680020 },
+    { "lat": 39.9004973, "lon": -75.1679081 },
+    { "lat": 39.9002381, "lon": -75.1677338 },
+    { "lat": 39.9001928, "lon": -75.1676292 },
+    { "lat": 39.9002545, "lon": -75.1670713 },
+    { "lat": 39.9003224, "lon": -75.1669774 },
+    { "lat": 39.9006105, "lon": -75.1669157 },
+    { "lat": 39.9011105, "lon": -75.1670150 },
+    { "lat": 39.9013698, "lon": -75.1671947 },
+    { "lat": 39.9014109, "lon": -75.1672912 },
+    { "lat": 39.9013430, "lon": -75.1678491 },
+    { "lat": 39.9012751, "lon": -75.1679323 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "american_football",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1471736142,
+  "bounds": {
+    "minlat": 39.9010521,
+    "minlon": -75.1720808,
+    "maxlat": 39.9013362,
+    "maxlon": -75.1718196
+  },
+  "geometry": [
+    { "lat": 39.9013362, "lon": -75.1719894 },
+    { "lat": 39.9010890, "lon": -75.1720808 },
+    { "lat": 39.9010521, "lon": -75.1719110 },
+    { "lat": 39.9012993, "lon": -75.1718196 },
+    { "lat": 39.9013362, "lon": -75.1719894 }
+  ],
+  "tags": {
+    "access": "private",
+    "indoor": "yes",
+    "intermittent": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Philadelphia 76ers Basketball Court",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "relation",
+  "id": 20144168,
+  "bounds": {
+    "minlat": 39.9009180,
+    "minlon": -75.1721678,
+    "maxlat": 39.9014714,
+    "maxlon": -75.1717340
+  },
+  "tags": {
+    "access": "private",
+    "indoor": "yes",
+    "intermittent": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Philadelphia Wings Lacrosse Floor",
+    "sport": "lacrosse",
+    "surface": "artificial_turf",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
+

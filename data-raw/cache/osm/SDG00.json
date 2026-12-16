@@ -1,0 +1,46 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:00:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 172683238,
+  "bounds": {
+    "minlat": 32.7827114,
+    "minlon": -117.1202213,
+    "maxlat": 32.7835480,
+    "maxlon": -117.1188976
+  },
+  "geometry": [
+    { "lat": 32.7831457, "lon": -117.1188976 },
+    { "lat": 32.7835480, "lon": -117.1200085 },
+    { "lat": 32.7830932, "lon": -117.1202213 },
+    { "lat": 32.7827114, "lon": -117.1190942 },
+    { "lat": 32.7831457, "lon": -117.1188976 }
+  ],
+  "tags": {
+    "addr:city": "San Diego",
+    "addr:postcode": "92108",
+    "addr:state": "CA",
+    "addr:street": "Stadium Plaza",
+    "addr:unit": "SDSU",
+    "description": "Home football field (playing surface) for the SDSU Aztecs (NCAA Division 1) of the Mountain West Conference",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Aztec Warrior Field",
+    "note": "Located inside SDCCU Stadium",
+    "sport": "american_football",
+    "surface": "grass",
+    "tourism": "attraction",
+    "website": "https://goaztecs.com/"
+  }
+}
+
+  ]
+}
+

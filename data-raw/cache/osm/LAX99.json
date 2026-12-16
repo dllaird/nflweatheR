@@ -1,0 +1,79 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:51:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 119353446,
+  "bounds": {
+    "minlat": 34.0138090,
+    "minlon": -118.2886642,
+    "maxlat": 34.0142812,
+    "maxlon": -118.2874458
+  },
+  "geometry": [
+    { "lat": 34.0142812, "lon": -118.2874467 },
+    { "lat": 34.0138106, "lon": -118.2874458 },
+    { "lat": 34.0138090, "lon": -118.2886633 },
+    { "lat": 34.0142796, "lon": -118.2886642 },
+    { "lat": 34.0142812, "lon": -118.2874467 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 407372680,
+  "bounds": {
+    "minlat": 34.0111767,
+    "minlon": -118.2912694,
+    "maxlat": 34.0121649,
+    "maxlon": -118.2904609
+  },
+  "geometry": [
+    { "lat": 34.0121649, "lon": -118.2912691 },
+    { "lat": 34.0121648, "lon": -118.2904609 },
+    { "lat": 34.0111767, "lon": -118.2904611 },
+    { "lat": 34.0111768, "lon": -118.2912694 },
+    { "lat": 34.0121649, "lon": -118.2912691 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "name": "Soboroff Sports Field",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 623565761,
+  "bounds": {
+    "minlat": 34.0122994,
+    "minlon": -118.2844354,
+    "maxlat": 34.0132368,
+    "maxlon": -118.2836694
+  },
+  "geometry": [
+    { "lat": 34.0132333, "lon": -118.2844354 },
+    { "lat": 34.0132368, "lon": -118.2836755 },
+    { "lat": 34.0123028, "lon": -118.2836694 },
+    { "lat": 34.0122994, "lon": -118.2844292 },
+    { "lat": 34.0132333, "lon": -118.2844354 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+}
+
+  ]
+}
+

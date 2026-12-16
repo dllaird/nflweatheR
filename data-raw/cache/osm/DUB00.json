@@ -1,0 +1,150 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:34:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4541251,
+  "bounds": {
+    "minlat": 53.3600199,
+    "minlon": -6.2520854,
+    "maxlat": 53.3614850,
+    "maxlon": -6.2501706
+  },
+  "geometry": [
+    { "lat": 53.3602706, "lon": -6.2520854 },
+    { "lat": 53.3614850, "lon": -6.2513769 },
+    { "lat": 53.3612344, "lon": -6.2501706 },
+    { "lat": 53.3600199, "lon": -6.2508788 },
+    { "lat": 53.3602706, "lon": -6.2520854 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "gaelic_games"
+  }
+},
+{
+  "type": "way",
+  "id": 135786579,
+  "bounds": {
+    "minlat": 53.3603185,
+    "minlon": -6.2571198,
+    "maxlat": 53.3607747,
+    "maxlon": -6.2553460
+  },
+  "geometry": [
+    { "lat": 53.3607747, "lon": -6.2570751 },
+    { "lat": 53.3607031, "lon": -6.2571198 },
+    { "lat": 53.3606264, "lon": -6.2567752 },
+    { "lat": 53.3604731, "lon": -6.2560859 },
+    { "lat": 53.3603185, "lon": -6.2553906 },
+    { "lat": 53.3603899, "lon": -6.2553460 },
+    { "lat": 53.3606972, "lon": -6.2567267 },
+    { "lat": 53.3607747, "lon": -6.2570751 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "recreation_ground",
+    "leisure": "pitch",
+    "name": "Portland Place Park",
+    "sport": "soccer;basketball",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 140675656,
+  "bounds": {
+    "minlat": 53.3581344,
+    "minlon": -6.2522031,
+    "maxlat": 53.3586274,
+    "maxlon": -6.2512703
+  },
+  "geometry": [
+    { "lat": 53.3586274, "lon": -6.2520392 },
+    { "lat": 53.3583287, "lon": -6.2522031 },
+    { "lat": 53.3582343, "lon": -6.2516905 },
+    { "lat": 53.3581856, "lon": -6.2517174 },
+    { "lat": 53.3581344, "lon": -6.2514574 },
+    { "lat": 53.3584730, "lon": -6.2512703 },
+    { "lat": 53.3586274, "lon": -6.2520392 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 929580078,
+  "bounds": {
+    "minlat": 53.3641054,
+    "minlon": -6.2498045,
+    "maxlat": 53.3646047,
+    "maxlon": -6.2486565
+  },
+  "geometry": [
+    { "lat": 53.3643694, "lon": -6.2498045 },
+    { "lat": 53.3646047, "lon": -6.2488368 },
+    { "lat": 53.3643406, "lon": -6.2486565 },
+    { "lat": 53.3641054, "lon": -6.2496242 },
+    { "lat": 53.3643694, "lon": -6.2498045 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "rugby"
+  }
+},
+{
+  "type": "way",
+  "id": 1085847802,
+  "bounds": {
+    "minlat": 53.3585638,
+    "minlon": -6.2522552,
+    "maxlat": 53.3592798,
+    "maxlon": -6.2509642
+  },
+  "geometry": [
+    { "lat": 53.3592798, "lon": -6.2521354 },
+    { "lat": 53.3590184, "lon": -6.2522552 },
+    { "lat": 53.3588989, "lon": -6.2516383 },
+    { "lat": 53.3586737, "lon": -6.2517492 },
+    { "lat": 53.3585638, "lon": -6.2512145 },
+    { "lat": 53.3590205, "lon": -6.2509642 },
+    { "lat": 53.3592798, "lon": -6.2521354 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1553208846,
+  "bounds": {
+    "minlat": 53.3606264,
+    "minlon": -6.2571198,
+    "maxlat": 53.3607771,
+    "maxlon": -6.2567267
+  },
+  "geometry": [
+    { "lat": 53.3607031, "lon": -6.2571198 },
+    { "lat": 53.3607771, "lon": -6.2570729 },
+    { "lat": 53.3606972, "lon": -6.2567267 },
+    { "lat": 53.3606264, "lon": -6.2567752 },
+    { "lat": 53.3607031, "lon": -6.2571198 }
+  ],
+  "tags": {
+    "leisure": "pitch"
+  }
+}
+
+  ]
+}
+

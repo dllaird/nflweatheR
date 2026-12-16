@@ -1,0 +1,55 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:02:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 47051858,
+  "bounds": {
+    "minlat": 37.7166579,
+    "minlon": -122.3888561,
+    "maxlat": 37.7180982,
+    "maxlon": -122.3869776
+  },
+  "geometry": [
+    { "lat": 37.7172956, "lon": -122.3888561 },
+    { "lat": 37.7180982, "lon": -122.3881371 },
+    { "lat": 37.7174641, "lon": -122.3869776 },
+    { "lat": 37.7166579, "lon": -122.3877715 },
+    { "lat": 37.7172956, "lon": -122.3888561 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 118728514,
+  "bounds": {
+    "minlat": 37.7130133,
+    "minlon": -122.3865743,
+    "maxlat": 37.7140534,
+    "maxlon": -122.3859793
+  },
+  "geometry": [
+    { "lat": 37.7140425, "lon": -122.3865743 },
+    { "lat": 37.7130133, "lon": -122.3865425 },
+    { "lat": 37.7130242, "lon": -122.3859793 },
+    { "lat": 37.7140534, "lon": -122.3860112 },
+    { "lat": 37.7140425, "lon": -122.3865743 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+}
+
+  ]
+}
+

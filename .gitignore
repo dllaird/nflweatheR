@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.idea/
+inst/doc
+
+# Large or re-downloadable build caches (rebuilt by the data-raw scripts)
+data-raw/cache/pbp/
+data-raw/cache/iem/
+data-raw/cache/precip_check/
+data-raw/cache/validation/
+data-raw/cache/iem_networks/

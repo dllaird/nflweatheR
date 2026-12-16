@@ -1,0 +1,62 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:38:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 30420677,
+  "bounds": {
+    "minlat": 33.4258834,
+    "minlon": -111.9329864,
+    "maxlat": 33.4269758,
+    "maxlon": -111.9321546
+  },
+  "geometry": [
+    { "lat": 33.4268639, "lon": -111.9321546 },
+    { "lat": 33.4269758, "lon": -111.9326955 },
+    { "lat": 33.4259952, "lon": -111.9329864 },
+    { "lat": 33.4258834, "lon": -111.9324457 },
+    { "lat": 33.4268639, "lon": -111.9321546 }
+  ],
+  "tags": {
+    "ele": "367",
+    "gnis:feature_id": "2467161",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Frank Kush Field",
+    "sport": "american_football",
+    "surface": "grass",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 675557447,
+  "bounds": {
+    "minlat": 33.4278226,
+    "minlon": -111.9321933,
+    "maxlat": 33.4283642,
+    "maxlon": -111.9316971
+  },
+  "geometry": [
+    { "lat": 33.4283642, "lon": -111.9320426 },
+    { "lat": 33.4278977, "lon": -111.9321933 },
+    { "lat": 33.4278226, "lon": -111.9318335 },
+    { "lat": 33.4282859, "lon": -111.9316971 },
+    { "lat": 33.4283642, "lon": -111.9320426 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "name": "Agility Field",
+    "sport": "american_football"
+  }
+}
+
+  ]
+}
+

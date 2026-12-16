@@ -1,0 +1,244 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:53:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 423196330,
+  "bounds": {
+    "minlat": 51.6033111,
+    "minlon": -0.0643876,
+    "maxlat": 51.6037621,
+    "maxlon": -0.0630714
+  },
+  "geometry": [
+    { "lat": 51.6037621, "lon": -0.0630929 },
+    { "lat": 51.6037370, "lon": -0.0643876 },
+    { "lat": 51.6033111, "lon": -0.0643660 },
+    { "lat": 51.6033364, "lon": -0.0630714 },
+    { "lat": 51.6037621, "lon": -0.0630929 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "no",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 423196331,
+  "bounds": {
+    "minlat": 51.6038258,
+    "minlon": -0.0640372,
+    "maxlat": 51.6039346,
+    "maxlon": -0.0636875
+  },
+  "geometry": [
+    { "lat": 51.6039234, "lon": -0.0640372 },
+    { "lat": 51.6039346, "lon": -0.0636957 },
+    { "lat": 51.6038370, "lon": -0.0636875 },
+    { "lat": 51.6038258, "lon": -0.0640289 },
+    { "lat": 51.6039234, "lon": -0.0640372 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "tennis",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 423196332,
+  "bounds": {
+    "minlat": 51.6038149,
+    "minlon": -0.0635490,
+    "maxlat": 51.6039707,
+    "maxlon": -0.0631070
+  },
+  "geometry": [
+    { "lat": 51.6039582, "lon": -0.0635490 },
+    { "lat": 51.6039707, "lon": -0.0631177 },
+    { "lat": 51.6038273, "lon": -0.0631070 },
+    { "lat": 51.6038149, "lon": -0.0635383 },
+    { "lat": 51.6039582, "lon": -0.0635490 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "soccer",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 636941979,
+  "bounds": {
+    "minlat": 51.6037171,
+    "minlon": -0.0667659,
+    "maxlat": 51.6046974,
+    "maxlon": -0.0656948
+  },
+  "geometry": [
+    { "lat": 51.6046590, "lon": -0.0667659 },
+    { "lat": 51.6037171, "lon": -0.0666698 },
+    { "lat": 51.6037555, "lon": -0.0656948 },
+    { "lat": 51.6046974, "lon": -0.0657909 },
+    { "lat": 51.6046590, "lon": -0.0667659 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1122161361,
+  "bounds": {
+    "minlat": 51.6016062,
+    "minlon": -0.0690733,
+    "maxlat": 51.6019728,
+    "maxlon": -0.0687104
+  },
+  "geometry": [
+    { "lat": 51.6016062, "lon": -0.0690517 },
+    { "lat": 51.6019649, "lon": -0.0690733 },
+    { "lat": 51.6019728, "lon": -0.0687319 },
+    { "lat": 51.6016141, "lon": -0.0687104 },
+    { "lat": 51.6016062, "lon": -0.0690517 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1416621797,
+  "bounds": {
+    "minlat": 51.6038384,
+    "minlon": -0.0635035,
+    "maxlat": 51.6039471,
+    "maxlon": -0.0631538
+  },
+  "geometry": [
+    { "lat": 51.6039359, "lon": -0.0635035 },
+    { "lat": 51.6039471, "lon": -0.0631621 },
+    { "lat": 51.6038496, "lon": -0.0631538 },
+    { "lat": 51.6038384, "lon": -0.0634953 },
+    { "lat": 51.6039359, "lon": -0.0635035 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "tennis",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1416621798,
+  "bounds": {
+    "minlat": 51.6038034,
+    "minlon": -0.0640827,
+    "maxlat": 51.6039592,
+    "maxlon": -0.0636407
+  },
+  "geometry": [
+    { "lat": 51.6039467, "lon": -0.0640827 },
+    { "lat": 51.6039592, "lon": -0.0636514 },
+    { "lat": 51.6038158, "lon": -0.0636407 },
+    { "lat": 51.6038034, "lon": -0.0640720 },
+    { "lat": 51.6039467, "lon": -0.0640827 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "soccer",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1416621799,
+  "bounds": {
+    "minlat": 51.6040567,
+    "minlon": -0.0644698,
+    "maxlat": 51.6043315,
+    "maxlon": -0.0642180
+  },
+  "geometry": [
+    { "lat": 51.6040567, "lon": -0.0644487 },
+    { "lat": 51.6043245, "lon": -0.0644698 },
+    { "lat": 51.6043315, "lon": -0.0642390 },
+    { "lat": 51.6040637, "lon": -0.0642180 },
+    { "lat": 51.6040567, "lon": -0.0644487 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "soccer",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1416621800,
+  "bounds": {
+    "minlat": 51.6040850,
+    "minlon": -0.0644300,
+    "maxlat": 51.6043024,
+    "maxlon": -0.0642542
+  },
+  "geometry": [
+    { "lat": 51.6040850, "lon": -0.0644113 },
+    { "lat": 51.6042971, "lon": -0.0644300 },
+    { "lat": 51.6043024, "lon": -0.0642730 },
+    { "lat": 51.6040904, "lon": -0.0642542 },
+    { "lat": 51.6040850, "lon": -0.0644113 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "tennis",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1416621801,
+  "bounds": {
+    "minlat": 51.6033695,
+    "minlon": -0.0628836,
+    "maxlat": 51.6036248,
+    "maxlon": -0.0626516
+  },
+  "geometry": [
+    { "lat": 51.6036194, "lon": -0.0628836 },
+    { "lat": 51.6036248, "lon": -0.0626678 },
+    { "lat": 51.6033749, "lon": -0.0626516 },
+    { "lat": 51.6033695, "lon": -0.0628674 },
+    { "lat": 51.6036194, "lon": -0.0628836 }
+  ],
+  "tags": {
+    "access": "private",
+    "hoops": "2",
+    "leisure": "pitch",
+    "sport": "basketball",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}
+

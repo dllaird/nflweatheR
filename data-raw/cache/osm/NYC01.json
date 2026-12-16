@@ -1,0 +1,58 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:57:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 180559973,
+  "bounds": {
+    "minlat": 40.8129964,
+    "minlon": -74.0747937,
+    "maxlat": 40.8140595,
+    "maxlon": -74.0739309
+  },
+  "geometry": [
+    { "lat": 40.8140595, "lon": -74.0742351 },
+    { "lat": 40.8139584, "lon": -74.0747937 },
+    { "lat": 40.8129964, "lon": -74.0744895 },
+    { "lat": 40.8130975, "lon": -74.0739309 },
+    { "lat": 40.8140595, "lon": -74.0742351 }
+  ],
+  "tags": {
+    "access": "private",
+    "artificial_turf": "FieldTurf Core",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "american_football",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1501251051,
+  "bounds": {
+    "minlat": 40.8135931,
+    "minlon": -74.0761617,
+    "maxlat": 40.8139031,
+    "maxlon": -74.0758538
+  },
+  "geometry": [
+    { "lat": 40.8139031, "lon": -74.0758927 },
+    { "lat": 40.8138824, "lon": -74.0761617 },
+    { "lat": 40.8135931, "lon": -74.0761228 },
+    { "lat": 40.8136138, "lon": -74.0758538 },
+    { "lat": 40.8139031, "lon": -74.0758927 }
+  ],
+  "tags": {
+    "leisure": "pitch"
+  }
+}
+
+  ]
+}
+

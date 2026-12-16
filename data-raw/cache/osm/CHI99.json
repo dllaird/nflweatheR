@@ -1,0 +1,169 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:23:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 26251650,
+  "bounds": {
+    "minlat": 40.0982736,
+    "minlon": -88.2347176,
+    "maxlat": 40.0993810,
+    "maxlon": -88.2334929
+  },
+  "geometry": [
+    { "lat": 40.0993726, "lon": -88.2346155 },
+    { "lat": 40.0993639, "lon": -88.2346493 },
+    { "lat": 40.0993540, "lon": -88.2346810 },
+    { "lat": 40.0993429, "lon": -88.2347176 },
+    { "lat": 40.0984943, "lon": -88.2347051 },
+    { "lat": 40.0984956, "lon": -88.2346101 },
+    { "lat": 40.0982736, "lon": -88.2346081 },
+    { "lat": 40.0982910, "lon": -88.2335417 },
+    { "lat": 40.0990893, "lon": -88.2335429 },
+    { "lat": 40.0990890, "lon": -88.2334929 },
+    { "lat": 40.0993801, "lon": -88.2334933 },
+    { "lat": 40.0993810, "lon": -88.2335664 },
+    { "lat": 40.0993726, "lon": -88.2346155 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 144183174,
+  "bounds": {
+    "minlat": 40.0987924,
+    "minlon": -88.2362813,
+    "maxlat": 40.0998197,
+    "maxlon": -88.2356468
+  },
+  "geometry": [
+    { "lat": 40.0987924, "lon": -88.2362626 },
+    { "lat": 40.0988008, "lon": -88.2356468 },
+    { "lat": 40.0998197, "lon": -88.2356664 },
+    { "lat": 40.0998140, "lon": -88.2362813 },
+    { "lat": 40.0987924, "lon": -88.2362626 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Zuppke Field",
+    "sport": "american_football",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 144480166,
+  "bounds": {
+    "minlat": 40.1015884,
+    "minlon": -88.2396109,
+    "maxlat": 40.1025237,
+    "maxlon": -88.2388586
+  },
+  "geometry": [
+    { "lat": 40.1025227, "lon": -88.2396109 },
+    { "lat": 40.1015884, "lon": -88.2396088 },
+    { "lat": 40.1015894, "lon": -88.2388586 },
+    { "lat": 40.1025237, "lon": -88.2388608 },
+    { "lat": 40.1025227, "lon": -88.2396109 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 1111625099,
+  "bounds": {
+    "minlat": 40.0960933,
+    "minlon": -88.2360188,
+    "maxlat": 40.0964271,
+    "maxlon": -88.2357988
+  },
+  "geometry": [
+    { "lat": 40.0964259, "lon": -88.2360188 },
+    { "lat": 40.0960933, "lon": -88.2360157 },
+    { "lat": 40.0960945, "lon": -88.2357988 },
+    { "lat": 40.0964271, "lon": -88.2358019 },
+    { "lat": 40.0964259, "lon": -88.2360188 }
+  ],
+  "tags": {
+    "hoops": "2",
+    "indoor": "yes",
+    "leisure": "pitch",
+    "level": "-1",
+    "name": "Lou Henson Court",
+    "sport": "basketball",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 1111808522,
+  "bounds": {
+    "minlat": 40.1004284,
+    "minlon": -88.2365970,
+    "maxlat": 40.1007548,
+    "maxlon": -88.2361198
+  },
+  "geometry": [
+    { "lat": 40.1004284, "lon": -88.2365932 },
+    { "lat": 40.1007516, "lon": -88.2365970 },
+    { "lat": 40.1007548, "lon": -88.2361236 },
+    { "lat": 40.1004317, "lon": -88.2361198 },
+    { "lat": 40.1004284, "lon": -88.2365932 }
+  ],
+  "tags": {
+    "indoor": "room",
+    "leisure": "pitch",
+    "level": "1",
+    "lit": "yes",
+    "name": "Gym 3",
+    "sport": "basketball",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 1111808523,
+  "bounds": {
+    "minlat": 40.1004340,
+    "minlon": -88.2358807,
+    "maxlat": 40.1007616,
+    "maxlon": -88.2354051
+  },
+  "geometry": [
+    { "lat": 40.1007556, "lon": -88.2358807 },
+    { "lat": 40.1007616, "lon": -88.2354121 },
+    { "lat": 40.1004399, "lon": -88.2354051 },
+    { "lat": 40.1004351, "lon": -88.2358052 },
+    { "lat": 40.1004340, "lon": -88.2358738 },
+    { "lat": 40.1007556, "lon": -88.2358807 }
+  ],
+  "tags": {
+    "indoor": "room",
+    "leisure": "pitch",
+    "level": "1",
+    "lit": "yes",
+    "name": "Gym 2",
+    "sport": "basketball",
+    "surface": "wood"
+  }
+}
+
+  ]
+}
+

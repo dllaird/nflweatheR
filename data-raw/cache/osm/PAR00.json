@@ -1,0 +1,60 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:57:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 23608423,
+  "bounds": {
+    "minlat": 48.9238717,
+    "minlon": 2.3594794,
+    "maxlat": 48.9250433,
+    "maxlon": 2.3607804
+  },
+  "geometry": [
+    { "lat": 48.9250433, "lon": 2.3604786 },
+    { "lat": 48.9249189, "lon": 2.3594794 },
+    { "lat": 48.9238717, "lon": 2.3597813 },
+    { "lat": 48.9239960, "lon": 2.3607804 },
+    { "lat": 48.9250433, "lon": 2.3604786 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 23608427,
+  "bounds": {
+    "minlat": 48.9263753,
+    "minlon": 2.3592333,
+    "maxlat": 48.9270357,
+    "maxlon": 2.3607037
+  },
+  "geometry": [
+    { "lat": 48.9269908, "lon": 2.3592333 },
+    { "lat": 48.9270357, "lon": 2.3606589 },
+    { "lat": 48.9264201, "lon": 2.3607037 },
+    { "lat": 48.9263753, "lon": 2.3592781 },
+    { "lat": 48.9269908, "lon": 2.3592333 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+}
+
+  ]
+}
+

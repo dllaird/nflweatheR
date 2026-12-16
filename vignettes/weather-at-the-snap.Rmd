@@ -1,0 +1,126 @@
+---
+title: "Weather at the snap"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Weather at the snap}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+has_ggplot2 <- requireNamespace("ggplot2", quietly = TRUE)
+```
+
+Game-level weather (one temperature and one wind speed per game) hides
+what players actually faced: rain that starts in the third quarter, wind
+that picks up at dusk, snow that comes and goes. `nflweatheR` attaches the
+weather of the **minute of each snap**, using the NOAA/NCEI 1-minute ASOS
+record of a nearby airport station.
+
+The code chunks that download data are not run when this vignette is
+built (CRAN builds have no network). The figure at the end uses a summary
+saved by `inst/validation/validate.R`.
+
+## Adding weather to play-by-play
+
+```{r, eval = FALSE}
+library(nflweatheR)
+pbp <- nflreadr::load_pbp(2023)
+pbp <- add_weather(pbp)
+```
+
+Each in-scope game takes one request to the Iowa Environmental Mesonet,
+at most one per second, and is cached (`nflweather_cache_dir()`). A
+season has about 200 in-scope games.
+
+`add_weather()` keeps every row and column of `pbp`, in the same order. It
+adds the snap-time weather and some bookkeeping columns:
+
+```{r, eval = FALSE}
+pbp[, c("desc", "wx_obs_time_utc", "temp_f", "wind_speed_mph",
+        "wind_gust_mph", "precip_type", "visibility_mi", "wx_station",
+        "wx_time_offset_min", "wx_exposed", "wx_time_estimated")]
+```
+
+* `wx_station` is the ASOS station used; `wx_station_dist_mi` is its
+  distance from the field. The primary and backup stations for each venue
+  are in `nfl_stadiums` and `asos_stations()`.
+* Each field is matched to the snap's UTC minute. If that minute is
+  missing, the nearest minute within `max_offset_min` (default 2) that has
+  a value is used, and `wx_time_offset_min` records the largest offset.
+* `wx_exposed` is `FALSE` under a closed retractable roof or SoFi
+  Stadium's canopy. With `indoor = "na"` those plays get `NA` weather.
+* Domes, international venues and games before 2000 keep their rows with
+  `NA` weather.
+
+## Where the snap time comes from
+
+nflverse's `time_of_day` is UTC only from 2005. In 2001-2004 it is the
+stadium's local clock, and in 2000 it is empty. `nflweatheR` converts it,
+repairs corrupted plays and games shifted by whole hours, and estimates
+missing times from neighbouring plays or the game clock. Estimated snap
+times are marked `wx_time_estimated = TRUE`. The details are in
+`system.file("validation", "time_alignment.md", package = "nflweatheR")`.
+
+## Wind relative to the field
+
+`extra = TRUE` adds the wind relative to the field's long axis, using the
+orientation in `nfl_stadiums` (from OpenStreetMap), together with
+precipitation totals for the preceding 15 and 60 minutes:
+
+```{r, eval = FALSE}
+pbp <- add_weather(pbp, extra = TRUE)
+pbp[, c("stadium_orientation_deg", "wind_dir_deg", "wind_speed_mph",
+        "wind_along_mph", "wind_cross_mph", "precip_60min_in")]
+```
+
+`wind_along_mph` is positive when the wind blows toward the end zone that
+the orientation bearing points to. Whether that end is the offense's goal
+depends on the drive direction, which you can take from the play-by-play.
+
+## Whole-game series
+
+```{r, eval = FALSE}
+sched <- nflreadr::load_schedules(2023)
+x <- get_game_weather(sched[sched$game_id == "2023_15_DEN_DET", ])
+```
+
+`get_game_weather()` returns every minute from one hour before kickoff to
+five hours after, with `minutes_from_kickoff`.
+
+## Example: fumbles by precipitation type
+
+Runs and passes from the 2016-2025 seasons (in-scope venues), grouped by the precipitation
+type at the snap. Error bars are ±2 binomial standard errors.
+
+```{r fumbles, eval = has_ggplot2, fig.width = 6, fig.height = 3.5, fig.alt = "Fumble rate per run or pass play by precipitation type at the snap, with error bars."}
+# summary written by inst/validation/validate.R
+fum <- read.csv("fumble_by_precip.csv")
+fum$precip_group <- factor(fum$precip_group,
+                           levels = c("none", "rain", "snow", "other"))
+fum <- fum[order(fum$precip_group), ]
+fum[, c("precip_group", "plays", "fumbles")]
+
+library(ggplot2)
+ggplot(fum, aes(precip_group, 100 * fumble_rate)) +
+  geom_col(fill = "#4C78A8", width = 0.6) +
+  geom_errorbar(aes(ymin = 100 * (fumble_rate - 2 * se),
+                    ymax = 100 * (fumble_rate + 2 * se)), width = 0.15) +
+  labs(x = "Precipitation at the snap", y = "Fumbles per 100 plays") +
+  theme_minimal()
+```
+
+These are raw rates. Snow and rain games differ from dry games in other
+ways too (teams, temperatures, game situations), so a model with suitable
+controls is needed before reading the gap as an effect of precipitation.
+
+## Data sources
+
+* NOAA NCEI, ASOS 1-minute data, pages 1 and 2 (DSI-6405, DSI-6406),
+  through the Iowa Environmental Mesonet.
+* OpenStreetMap contributors (ODbL), field geometry.
+* nflverse schedules and play-by-play.
+
+Open questions about the data are listed in
+`system.file("TODO_verify.md", package = "nflweatheR")`.

@@ -1,0 +1,36 @@
+Package: nflweatheR
+Title: Weather at the Moment of Each NFL Snap
+Version: 0.0.0.9000
+Authors@R:
+    person("Dylan", "Laird", role = c("aut", "cre"),
+           email = "dllaird@iu.edu")
+Description: Attaches weather observed at the moment of each snap to NFL
+    play-by-play data from 'nflreadr'. Observations come from NOAA/NCEI
+    1-minute Automated Surface Observing System (ASOS) data (DSI-6405 and
+    DSI-6406) at the nearest suitable airport station, retrieved through the
+    Iowa Environmental Mesonet <https://mesonet.agron.iastate.edu/>.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    httr2,
+    stats,
+    tibble,
+    tools,
+    utils
+Suggests:
+    ggplot2,
+    httptest2,
+    knitr,
+    nflreadr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+VignetteBuilder: knitr

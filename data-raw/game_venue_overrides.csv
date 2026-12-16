@@ -1,0 +1,9 @@
+game_id,stadium_id,roof,nflverse_stadium_id,nflverse_roof,venue,source
+2025_01_KC_LAC,SAO00,outdoors,LAX01,dome,"Neo Quimica Arena (Arena Corinthians), Sao Paulo",https://en.wikipedia.org/wiki/NFL_International_Series (Brazil); pbp column `stadium` = Arena Corinthians
+2025_04_MIN_PIT,DUB00,outdoors,PIT00,outdoors,"Croke Park, Dublin",https://en.wikipedia.org/wiki/NFL_International_Series (Ireland); pbp column `stadium` = Croke Park
+2025_05_MIN_CLE,LON02,outdoors,CLE00,outdoors,"Tottenham Hotspur Stadium, London",https://en.wikipedia.org/wiki/NFL_International_Series (United Kingdom); pbp column `stadium` = Tottenham Hotspur Stadium
+2025_06_DEN_NYJ,LON02,outdoors,NYC01,outdoors,"Tottenham Hotspur Stadium, London",https://en.wikipedia.org/wiki/NFL_International_Series (United Kingdom); pbp column `stadium` = Tottenham Hotspur Stadium
+2025_07_LA_JAX,LON00,outdoors,JAX00,outdoors,"Wembley Stadium, London",https://en.wikipedia.org/wiki/NFL_International_Series (United Kingdom); pbp column `stadium` = Wembley Stadium
+2025_10_ATL_IND,BER00,outdoors,IND00,closed,"Olympiastadion, Berlin",https://en.wikipedia.org/wiki/NFL_International_Series (Germany); pbp column `stadium` = Olympic Stadium
+2025_11_WAS_MIA,MAD01,,MIA00,outdoors,"Santiago Bernabeu, Madrid",https://en.wikipedia.org/wiki/NFL_International_Series (Spain); pbp column `stadium` = Bernabeu. Retractable roof; open/closed state for this game not verified.
+2026_05_PHI_JAX,LON02,outdoors,JAX00,outdoors,"Tottenham Hotspur Stadium, London",nflverse schedule `stadium` = Tottenham Hotspur Stadium but stadium_id = JAX00; https://en.wikipedia.org/wiki/NFL_International_Series

@@ -1,0 +1,76 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:33:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 54223820,
+  "bounds": {
+    "minlat": 43.6409426,
+    "minlon": -79.3901006,
+    "maxlat": 43.6419984,
+    "maxlon": -79.3882981
+  },
+  "geometry": [
+    { "lat": 43.6409426, "lon": -79.3889258 },
+    { "lat": 43.6415170, "lon": -79.3901006 },
+    { "lat": 43.6416282, "lon": -79.3900141 },
+    { "lat": 43.6417344, "lon": -79.3898860 },
+    { "lat": 43.6418021, "lon": -79.3898008 },
+    { "lat": 43.6418531, "lon": -79.3896834 },
+    { "lat": 43.6419363, "lon": -79.3894461 },
+    { "lat": 43.6419826, "lon": -79.3892226 },
+    { "lat": 43.6419984, "lon": -79.3890170 },
+    { "lat": 43.6419813, "lon": -79.3888214 },
+    { "lat": 43.6419363, "lon": -79.3886415 },
+    { "lat": 43.6418649, "lon": -79.3884545 },
+    { "lat": 43.6417864, "lon": -79.3882981 },
+    { "lat": 43.6409426, "lon": -79.3889258 }
+  ],
+  "tags": {
+    "access": "private",
+    "baseball:outfield:center": "400 feet",
+    "baseball:outfield:corners": "328 feet",
+    "baseball:outfield:gap": "375 feet",
+    "covered": "yes",
+    "indoor": "yes",
+    "layer": "-1",
+    "leisure": "pitch",
+    "location": "underground",
+    "note": "indoor playingfield is below ground level. Position guesstimated.",
+    "sport": "baseball",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 112652539,
+  "bounds": {
+    "minlat": 43.6394039,
+    "minlon": -79.3917296,
+    "maxlat": 43.6396342,
+    "maxlon": -79.3912602
+  },
+  "geometry": [
+    { "lat": 43.6395406, "lon": -79.3917296 },
+    { "lat": 43.6396342, "lon": -79.3913198 },
+    { "lat": 43.6394976, "lon": -79.3912602 },
+    { "lat": 43.6394039, "lon": -79.3916699 },
+    { "lat": 43.6395406, "lon": -79.3917296 }
+  ],
+  "tags": {
+    "courts": "1",
+    "leisure": "pitch",
+    "source": "Bing",
+    "sport": "tennis"
+  }
+}
+
+  ]
+}
+

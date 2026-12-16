@@ -1,0 +1,34 @@
+bibentry(
+  bibtype = "Manual",
+  title = "{nflweatheR}: Weather at the Moment of Each {NFL} Snap",
+  author = person("Dylan", "Laird"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  textVersion = paste0(
+    "Laird D (2026). nflweatheR: Weather at the Moment of Each NFL Snap. ",
+    "R package version ", meta$Version, ".")
+)
+
+bibentry(
+  bibtype = "Misc",
+  title = "Automated Surface Observing System ({ASOS}) 1-Minute Data, Pages 1 and 2 ({DSI}-6405, {DSI}-6406)",
+  author = person("NOAA National Centers for Environmental Information"),
+  year = "2026",
+  url = "https://www.ncei.noaa.gov/products/land-based-station/automated-surface-weather-observing-systems",
+  textVersion = paste(
+    "NOAA National Centers for Environmental Information. Automated Surface",
+    "Observing System (ASOS) 1-Minute Data, Pages 1 and 2 (DSI-6405,",
+    "DSI-6406). Retrieved through the Iowa Environmental Mesonet,",
+    "https://mesonet.agron.iastate.edu/.")
+)
+
+bibentry(
+  bibtype = "Misc",
+  title = "Iowa Environmental Mesonet: {ASOS} One Minute Data Download",
+  author = person("Iowa State University"),
+  year = "2026",
+  url = "https://mesonet.agron.iastate.edu/request/asos/1min.phtml",
+  textVersion = paste(
+    "Iowa Environmental Mesonet, Iowa State University. ASOS One Minute",
+    "Data Download. https://mesonet.agron.iastate.edu/request/asos/1min.phtml")
+)

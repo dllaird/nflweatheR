@@ -1,0 +1,37 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:49:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 1078689758,
+  "bounds": {
+    "minlat": 33.9515610,
+    "minlon": -118.3404501,
+    "maxlat": 33.9518226,
+    "maxlon": -118.3398188
+  },
+  "geometry": [
+    { "lat": 33.9515610, "lon": -118.3403303 },
+    { "lat": 33.9516874, "lon": -118.3404414 },
+    { "lat": 33.9517088, "lon": -118.3404501 },
+    { "lat": 33.9517401, "lon": -118.3403809 },
+    { "lat": 33.9517305, "lon": -118.3403713 },
+    { "lat": 33.9518226, "lon": -118.3401695 },
+    { "lat": 33.9515646, "lon": -118.3398188 },
+    { "lat": 33.9515610, "lon": -118.3403303 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+}
+
+  ]
+}
+

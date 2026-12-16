@@ -1,0 +1,129 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:17:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 187011790,
+  "bounds": {
+    "minlat": 35.2252710,
+    "minlon": -80.8535041,
+    "maxlat": 35.2263941,
+    "maxlon": -80.8521840
+  },
+  "geometry": [
+    { "lat": 35.2263941, "lon": -80.8529285 },
+    { "lat": 35.2259980, "lon": -80.8535041 },
+    { "lat": 35.2252710, "lon": -80.8527619 },
+    { "lat": 35.2256710, "lon": -80.8521840 },
+    { "lat": 35.2263941, "lon": -80.8529285 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "american_football;soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 250487152,
+  "bounds": {
+    "minlat": 35.2293107,
+    "minlon": -80.8529041,
+    "maxlat": 35.2302973,
+    "maxlon": -80.8516483
+  },
+  "geometry": [
+    { "lat": 35.2299701, "lon": -80.8529041 },
+    { "lat": 35.2293107, "lon": -80.8520099 },
+    { "lat": 35.2296379, "lon": -80.8516483 },
+    { "lat": 35.2302973, "lon": -80.8525426 },
+    { "lat": 35.2299701, "lon": -80.8529041 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Panthers' Practice Field #1",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1258021789,
+  "bounds": {
+    "minlat": 35.2235424,
+    "minlon": -80.8545851,
+    "maxlat": 35.2236680,
+    "maxlon": -80.8544394
+  },
+  "geometry": [
+    { "lat": 35.2236255, "lon": -80.8545851 },
+    { "lat": 35.2235424, "lon": -80.8545163 },
+    { "lat": 35.2235850, "lon": -80.8544394 },
+    { "lat": 35.2236680, "lon": -80.8545081 },
+    { "lat": 35.2236255, "lon": -80.8545851 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+},
+{
+  "type": "way",
+  "id": 1430053157,
+  "bounds": {
+    "minlat": 35.2289681,
+    "minlon": -80.8533745,
+    "maxlat": 35.2299547,
+    "maxlon": -80.8521187
+  },
+  "geometry": [
+    { "lat": 35.2296275, "lon": -80.8533745 },
+    { "lat": 35.2289681, "lon": -80.8524803 },
+    { "lat": 35.2292953, "lon": -80.8521187 },
+    { "lat": 35.2299547, "lon": -80.8530130 },
+    { "lat": 35.2296275, "lon": -80.8533745 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Panthers' Practice Field #2",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1430053158,
+  "bounds": {
+    "minlat": 35.2285608,
+    "minlon": -80.8537605,
+    "maxlat": 35.2295474,
+    "maxlon": -80.8525047
+  },
+  "geometry": [
+    { "lat": 35.2292202, "lon": -80.8537605 },
+    { "lat": 35.2285608, "lon": -80.8528663 },
+    { "lat": 35.2288880, "lon": -80.8525047 },
+    { "lat": 35.2295474, "lon": -80.8533990 },
+    { "lat": 35.2292202, "lon": -80.8537605 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Panthers' Practice Field #3",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+}
+
+  ]
+}
+

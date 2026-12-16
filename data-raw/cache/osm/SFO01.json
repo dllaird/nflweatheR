@@ -1,0 +1,347 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:53:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 85247940,
+  "bounds": {
+    "minlat": 37.4027454,
+    "minlon": -121.9676088,
+    "maxlat": 37.4038124,
+    "maxlon": -121.9665075
+  },
+  "geometry": [
+    { "lat": 37.4035852, "lon": -121.9676088 },
+    { "lat": 37.4038124, "lon": -121.9670873 },
+    { "lat": 37.4029727, "lon": -121.9665075 },
+    { "lat": 37.4027454, "lon": -121.9670292 },
+    { "lat": 37.4035852, "lon": -121.9676088 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+},
+{
+  "type": "way",
+  "id": 85247943,
+  "bounds": {
+    "minlat": 37.4030470,
+    "minlon": -121.9669832,
+    "maxlat": 37.4040556,
+    "maxlon": -121.9659561
+  },
+  "geometry": [
+    { "lat": 37.4038486, "lon": -121.9669832 },
+    { "lat": 37.4040556, "lon": -121.9664972 },
+    { "lat": 37.4032540, "lon": -121.9659561 },
+    { "lat": 37.4030470, "lon": -121.9664422 },
+    { "lat": 37.4038486, "lon": -121.9669832 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+},
+{
+  "type": "way",
+  "id": 85247944,
+  "bounds": {
+    "minlat": 37.4032750,
+    "minlon": -121.9664674,
+    "maxlat": 37.4042812,
+    "maxlon": -121.9654390
+  },
+  "geometry": [
+    { "lat": 37.4032750, "lon": -121.9659251 },
+    { "lat": 37.4034835, "lon": -121.9654390 },
+    { "lat": 37.4042812, "lon": -121.9659812 },
+    { "lat": 37.4040726, "lon": -121.9664674 },
+    { "lat": 37.4032750, "lon": -121.9659251 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "american_football"
+  }
+},
+{
+  "type": "way",
+  "id": 120430989,
+  "bounds": {
+    "minlat": 37.4040617,
+    "minlon": -121.9690121,
+    "maxlat": 37.4051868,
+    "maxlon": -121.9677653
+  },
+  "geometry": [
+    { "lat": 37.4048952, "lon": -121.9690121 },
+    { "lat": 37.4040617, "lon": -121.9684473 },
+    { "lat": 37.4043534, "lon": -121.9677653 },
+    { "lat": 37.4051868, "lon": -121.9683301 },
+    { "lat": 37.4048952, "lon": -121.9690121 }
+  ],
+  "tags": {
+    "access": "permit",
+    "group_only": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "operator": "Santa Clara Parks and Recreation Department",
+    "operator:type": "public",
+    "operator:wikidata": "Q18151151",
+    "owner": "City of Santa Clara",
+    "owner:wikidata": "Q108082926",
+    "ownership": "public",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 296376254,
+  "bounds": {
+    "minlat": 37.4046830,
+    "minlon": -121.9673784,
+    "maxlat": 37.4057614,
+    "maxlon": -121.9661935
+  },
+  "geometry": [
+    { "lat": 37.4054877, "lon": -121.9673784 },
+    { "lat": 37.4057614, "lon": -121.9667411 },
+    { "lat": 37.4049567, "lon": -121.9661935 },
+    { "lat": 37.4046830, "lon": -121.9668307 },
+    { "lat": 37.4054877, "lon": -121.9673784 }
+  ],
+  "tags": {
+    "access": "permit",
+    "group_only": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "operator": "Santa Clara Parks and Recreation Department",
+    "operator:type": "public",
+    "operator:wikidata": "Q18151151",
+    "owner": "City of Santa Clara",
+    "owner:wikidata": "Q108082926",
+    "ownership": "public",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 296376255,
+  "bounds": {
+    "minlat": 37.4043739,
+    "minlon": -121.9682398,
+    "maxlat": 37.4055330,
+    "maxlon": -121.9669657
+  },
+  "geometry": [
+    { "lat": 37.4052475, "lon": -121.9682398 },
+    { "lat": 37.4055330, "lon": -121.9675665 },
+    { "lat": 37.4046658, "lon": -121.9669657 },
+    { "lat": 37.4043739, "lon": -121.9676470 },
+    { "lat": 37.4052475, "lon": -121.9682398 }
+  ],
+  "tags": {
+    "access": "permit",
+    "group_only": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "operator": "Santa Clara Parks and Recreation Department",
+    "operator:type": "public",
+    "operator:wikidata": "Q18151151",
+    "owner": "City of Santa Clara",
+    "owner:wikidata": "Q108082926",
+    "ownership": "public",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 357300430,
+  "bounds": {
+    "minlat": 37.4026189,
+    "minlon": -121.9703673,
+    "maxlat": 37.4037396,
+    "maxlon": -121.9692412
+  },
+  "geometry": [
+    { "lat": 37.4026189, "lon": -121.9697654 },
+    { "lat": 37.4028403, "lon": -121.9692412 },
+    { "lat": 37.4037396, "lon": -121.9698431 },
+    { "lat": 37.4035182, "lon": -121.9703673 },
+    { "lat": 37.4026189, "lon": -121.9697654 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "manufacturer": "West Coast Turf",
+    "manufacturer:wikidata": "Q139992049",
+    "model": "Ready Play Grass",
+    "model:wikidata": "Q139992060",
+    "species": "Cynodon dactylon × Cynodon transvaalensis;Lolium sp.",
+    "species:wikidata": "Q116508902;Q158509",
+    "sport": "american_football",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1089559930,
+  "bounds": {
+    "minlat": 37.4014308,
+    "minlon": -121.9697033,
+    "maxlat": 37.4016657,
+    "maxlon": -121.9693554
+  },
+  "geometry": [
+    { "lat": 37.4015531, "lon": -121.9697033 },
+    { "lat": 37.4014308, "lon": -121.9696212 },
+    { "lat": 37.4015434, "lon": -121.9693554 },
+    { "lat": 37.4016657, "lon": -121.9694376 },
+    { "lat": 37.4015531, "lon": -121.9697033 }
+  ],
+  "tags": {
+    "hoops": "2",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890559,
+  "bounds": {
+    "minlat": 37.4054288,
+    "minlon": -121.9729964,
+    "maxlat": 37.4056657,
+    "maxlon": -121.9727621
+  },
+  "geometry": [
+    { "lat": 37.4056657, "lon": -121.9728868 },
+    { "lat": 37.4054737, "lon": -121.9727621 },
+    { "lat": 37.4054288, "lon": -121.9728716 },
+    { "lat": 37.4056207, "lon": -121.9729964 },
+    { "lat": 37.4056657, "lon": -121.9728868 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890560,
+  "bounds": {
+    "minlat": 37.4054926,
+    "minlon": -121.9728128,
+    "maxlat": 37.4057295,
+    "maxlon": -121.9725785
+  },
+  "geometry": [
+    { "lat": 37.4057295, "lon": -121.9727032 },
+    { "lat": 37.4055376, "lon": -121.9725785 },
+    { "lat": 37.4054926, "lon": -121.9726880 },
+    { "lat": 37.4056846, "lon": -121.9728128 },
+    { "lat": 37.4057295, "lon": -121.9727032 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890561,
+  "bounds": {
+    "minlat": 37.4053606,
+    "minlon": -121.9731716,
+    "maxlat": 37.4055975,
+    "maxlon": -121.9729374
+  },
+  "geometry": [
+    { "lat": 37.4055975, "lon": -121.9730621 },
+    { "lat": 37.4054055, "lon": -121.9729374 },
+    { "lat": 37.4053606, "lon": -121.9730469 },
+    { "lat": 37.4055526, "lon": -121.9731716 },
+    { "lat": 37.4055975, "lon": -121.9730621 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890562,
+  "bounds": {
+    "minlat": 37.4055617,
+    "minlon": -121.9726315,
+    "maxlat": 37.4057985,
+    "maxlon": -121.9723972
+  },
+  "geometry": [
+    { "lat": 37.4057985, "lon": -121.9725219 },
+    { "lat": 37.4056066, "lon": -121.9723972 },
+    { "lat": 37.4055617, "lon": -121.9725067 },
+    { "lat": 37.4057536, "lon": -121.9726315 },
+    { "lat": 37.4057985, "lon": -121.9725219 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890563,
+  "bounds": {
+    "minlat": 37.4056187,
+    "minlon": -121.9724464,
+    "maxlat": 37.4058556,
+    "maxlon": -121.9722121
+  },
+  "geometry": [
+    { "lat": 37.4058556, "lon": -121.9723368 },
+    { "lat": 37.4056636, "lon": -121.9722121 },
+    { "lat": 37.4056187, "lon": -121.9723216 },
+    { "lat": 37.4058106, "lon": -121.9724464 },
+    { "lat": 37.4058556, "lon": -121.9723368 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1349890564,
+  "bounds": {
+    "minlat": 37.4056922,
+    "minlon": -121.9722726,
+    "maxlat": 37.4059291,
+    "maxlon": -121.9720383
+  },
+  "geometry": [
+    { "lat": 37.4059291, "lon": -121.9721630 },
+    { "lat": 37.4057371, "lon": -121.9720383 },
+    { "lat": 37.4056922, "lon": -121.9721478 },
+    { "lat": 37.4058842, "lon": -121.9722726 },
+    { "lat": 37.4059291, "lon": -121.9721630 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+}
+
+  ]
+}
+

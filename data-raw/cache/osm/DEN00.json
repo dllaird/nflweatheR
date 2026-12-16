@@ -1,0 +1,86 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:33:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 72605220,
+  "bounds": {
+    "minlat": 39.7434453,
+    "minlon": -105.0203962,
+    "maxlat": 39.7444385,
+    "maxlon": -105.0198172
+  },
+  "geometry": [
+    { "lat": 39.7444385, "lon": -105.0203908 },
+    { "lat": 39.7444367, "lon": -105.0198172 },
+    { "lat": 39.7434453, "lon": -105.0198228 },
+    { "lat": 39.7434471, "lon": -105.0203962 },
+    { "lat": 39.7444385, "lon": -105.0203908 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "sport": "multi;american_football;field_lacrosse",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 324362008,
+  "bounds": {
+    "minlat": 39.7437644,
+    "minlon": -105.0204274,
+    "maxlat": 39.7441150,
+    "maxlon": -105.0203959
+  },
+  "geometry": [
+    { "lat": 39.7441148, "lon": -105.0203959 },
+    { "lat": 39.7437644, "lon": -105.0203983 },
+    { "lat": 39.7437646, "lon": -105.0204274 },
+    { "lat": 39.7441150, "lon": -105.0204249 },
+    { "lat": 39.7441148, "lon": -105.0203959 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Broncos",
+    "ref": "Broncos",
+    "sport": "multi",
+    "surface": "tartan"
+  }
+},
+{
+  "type": "way",
+  "id": 324362009,
+  "bounds": {
+    "minlat": 39.7437594,
+    "minlon": -105.0198193,
+    "maxlat": 39.7441113,
+    "maxlon": -105.0197898
+  },
+  "geometry": [
+    { "lat": 39.7441113, "lon": -105.0198174 },
+    { "lat": 39.7441112, "lon": -105.0197898 },
+    { "lat": 39.7437594, "lon": -105.0197916 },
+    { "lat": 39.7437595, "lon": -105.0198193 },
+    { "lat": 39.7441113, "lon": -105.0198174 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Visitors",
+    "ref": "Visitors",
+    "sport": "multi",
+    "surface": "tartan"
+  }
+}
+
+  ]
+}
+

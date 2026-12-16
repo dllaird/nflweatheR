@@ -1,0 +1,39 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:55:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 42639671,
+  "bounds": {
+    "minlat": 44.9762994,
+    "minlon": -93.2252959,
+    "maxlat": 44.9767727,
+    "maxlon": -93.2238600
+  },
+  "geometry": [
+    { "lat": 44.9763019, "lon": -93.2252959 },
+    { "lat": 44.9762994, "lon": -93.2238615 },
+    { "lat": 44.9767703, "lon": -93.2238600 },
+    { "lat": 44.9767727, "lon": -93.2252944 },
+    { "lat": 44.9763019, "lon": -93.2252959 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "operator": "University of Minnesota",
+    "operator:wikidata": "Q238101",
+    "sport": "american_football",
+    "surface": "artificial_turf"
+  }
+}
+
+  ]
+}
+

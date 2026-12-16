@@ -1,0 +1,125 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:52:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 143876333,
+  "bounds": {
+    "minlat": 51.4553823,
+    "minlon": -0.3424237,
+    "maxlat": 51.4566199,
+    "maxlon": -0.3406187
+  },
+  "geometry": [
+    { "lat": 51.4562636, "lon": -0.3424237 },
+    { "lat": 51.4553823, "lon": -0.3414454 },
+    { "lat": 51.4557386, "lon": -0.3406187 },
+    { "lat": 51.4566199, "lon": -0.3415972 },
+    { "lat": 51.4562636, "lon": -0.3424237 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "rugby_union",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 630881800,
+  "bounds": {
+    "minlat": 51.4571002,
+    "minlon": -0.3452929,
+    "maxlat": 51.4577274,
+    "maxlon": -0.3438501
+  },
+  "geometry": [
+    { "lat": 51.4577274, "lon": -0.3451971 },
+    { "lat": 51.4571941, "lon": -0.3452929 },
+    { "lat": 51.4571002, "lon": -0.3439459 },
+    { "lat": 51.4576335, "lon": -0.3438501 },
+    { "lat": 51.4577274, "lon": -0.3451971 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 630881801,
+  "bounds": {
+    "minlat": 51.4561295,
+    "minlon": -0.3451911,
+    "maxlat": 51.4570627,
+    "maxlon": -0.3441613
+  },
+  "geometry": [
+    { "lat": 51.4570627, "lon": -0.3449724 },
+    { "lat": 51.4562103, "lon": -0.3451911 },
+    { "lat": 51.4561295, "lon": -0.3443800 },
+    { "lat": 51.4569819, "lon": -0.3441613 },
+    { "lat": 51.4570627, "lon": -0.3449724 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "rugby_union",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 630881803,
+  "bounds": {
+    "minlat": 51.4563884,
+    "minlon": -0.3462928,
+    "maxlat": 51.4572322,
+    "maxlon": -0.3451905
+  },
+  "geometry": [
+    { "lat": 51.4570727, "lon": -0.3462928 },
+    { "lat": 51.4563884, "lon": -0.3458925 },
+    { "lat": 51.4565479, "lon": -0.3451905 },
+    { "lat": 51.4572322, "lon": -0.3455907 },
+    { "lat": 51.4570727, "lon": -0.3462928 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "rugby_union",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 630881804,
+  "bounds": {
+    "minlat": 51.4556279,
+    "minlon": -0.3458820,
+    "maxlat": 51.4561113,
+    "maxlon": -0.3445426
+  },
+  "geometry": [
+    { "lat": 51.4560861, "lon": -0.3458820 },
+    { "lat": 51.4556279, "lon": -0.3458594 },
+    { "lat": 51.4556531, "lon": -0.3445426 },
+    { "lat": 51.4561113, "lon": -0.3445652 },
+    { "lat": 51.4560861, "lon": -0.3458820 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "rugby_union",
+    "surface": "grass"
+  }
+}
+
+  ]
+}
+

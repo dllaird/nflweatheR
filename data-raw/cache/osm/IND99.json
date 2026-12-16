@@ -1,0 +1,49 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:41:52Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 113047351,
+  "bounds": {
+    "minlat": 39.7643503,
+    "minlon": -86.1692368,
+    "maxlat": 39.7654468,
+    "maxlon": -86.1677799
+  },
+  "geometry": [
+    { "lat": 39.7654468, "lon": -86.1687803 },
+    { "lat": 39.7653936, "lon": -86.1688774 },
+    { "lat": 39.7652492, "lon": -86.1689149 },
+    { "lat": 39.7652430, "lon": -86.1689245 },
+    { "lat": 39.7649730, "lon": -86.1690973 },
+    { "lat": 39.7645565, "lon": -86.1692368 },
+    { "lat": 39.7644781, "lon": -86.1692260 },
+    { "lat": 39.7644122, "lon": -86.1691563 },
+    { "lat": 39.7643915, "lon": -86.1690973 },
+    { "lat": 39.7643731, "lon": -86.1688829 },
+    { "lat": 39.7643503, "lon": -86.1685609 },
+    { "lat": 39.7643827, "lon": -86.1681546 },
+    { "lat": 39.7643915, "lon": -86.1681156 },
+    { "lat": 39.7643586, "lon": -86.1679440 },
+    { "lat": 39.7644458, "lon": -86.1677814 },
+    { "lat": 39.7650841, "lon": -86.1677799 },
+    { "lat": 39.7654265, "lon": -86.1680888 },
+    { "lat": 39.7654468, "lon": -86.1687803 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "baseball",
+    "surface": "grass"
+  }
+}
+
+  ]
+}
+

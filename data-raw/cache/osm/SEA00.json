@@ -1,0 +1,83 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T17:01:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 163840038,
+  "bounds": {
+    "minlat": 47.5946489,
+    "minlon": -122.3319792,
+    "maxlat": 47.5956683,
+    "maxlon": -122.3312793
+  },
+  "geometry": [
+    { "lat": 47.5956683, "lon": -122.3312793 },
+    { "lat": 47.5956683, "lon": -122.3319792 },
+    { "lat": 47.5946489, "lon": -122.3319792 },
+    { "lat": 47.5946489, "lon": -122.3312793 },
+    { "lat": 47.5956683, "lon": -122.3312793 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "american_football",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 174251770,
+  "bounds": {
+    "minlat": 47.5946716,
+    "minlon": -122.3320797,
+    "maxlat": 47.5956267,
+    "maxlon": -122.3311838
+  },
+  "geometry": [
+    { "lat": 47.5956267, "lon": -122.3311838 },
+    { "lat": 47.5946716, "lon": -122.3311838 },
+    { "lat": 47.5946716, "lon": -122.3320797 },
+    { "lat": 47.5956267, "lon": -122.3320797 },
+    { "lat": 47.5956267, "lon": -122.3311838 }
+  ],
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "lit": "yes",
+    "note": "During Seattle Sounders FC games the playing surface is branded as the \"Emerald Queen Casino Pitch at Lumen Field.\"",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "relation",
+  "id": 5729177,
+  "bounds": {
+    "minlat": 47.5909960,
+    "minlon": -122.3330636,
+    "maxlat": 47.5919764,
+    "maxlon": -122.3315303
+  },
+  "tags": {
+    "access": "private",
+    "baseball": "infield",
+    "gnis:feature_id": "2061689",
+    "layer": "1",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "baseball",
+    "surface": "grass",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
+

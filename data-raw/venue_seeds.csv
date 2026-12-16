@@ -1,0 +1,71 @@
+venue_key,stadium_id,season_from,season_to,wiki_title,country,state,roof_type,notes
+ATL00,ATL00,,,Georgia Dome,US,GA,dome,Demolished 2017.
+ATL97,ATL97,,,Mercedes-Benz Stadium,US,GA,retractable,
+BAL00,BAL00,,,M&T Bank Stadium,US,MD,outdoors,
+BER00,BER00,,,Olympiastadion (Berlin),DE,,outdoors,stadium_id not in nflverse; created by nflweatheR for 2025_10_ATL_IND (see game_venue_overrides).
+BOS00,BOS00,,,Gillette Stadium,US,MA,outdoors,
+BOS99,BOS99,,,Foxboro Stadium,US,MA,outdoors,Demolished 2002.
+BRG00,BRG00,,,Tiger Stadium (LSU),US,LA,outdoors,Saints home games after Hurricane Katrina (2005).
+BUF00,BUF00,,2025,Ralph Wilson Stadium,US,NY,outdoors,Original stadium in Orchard Park (Rich/Ralph Wilson/New Era/Highmark). Replaced in 2026.
+BUF00_2026,BUF00,2026,,Highmark Stadium,US,NY,outdoors,New stadium opened 2026 across the street from the 1973 stadium; nflverse reuses stadium_id BUF00.
+BUF01,BUF01,,,Rogers Centre,CA,ON,retractable,Bills Toronto Series 2008-2013. Canada: no ASOS 1-minute data.
+CAR00,CAR00,,,Bank of America Stadium,US,NC,outdoors,
+CHI98,CHI98,,,Soldier Field,US,IL,outdoors,Bowl rebuilt 2002 (Bears played 2002 in Champaign); geometry is the post-2003 field.
+CHI99,CHI99,,,"Memorial Stadium (Champaign, Illinois)",US,IL,outdoors,Bears home games 2002.
+CIN00,CIN00,,,Paycor Stadium,US,OH,outdoors,
+CIN99,CIN99,,,Riverfront Stadium,US,OH,outdoors,Cinergy Field; demolished 2002.
+CLE00,CLE00,,,Huntington Bank Field,US,OH,outdoors,Lakefront (Lake Erie).
+DAL00,DAL00,,,AT&T Stadium,US,TX,retractable,
+DAL99,DAL99,,,Texas Stadium,US,TX,outdoors,Partial roof with an opening over the field; demolished 2010.
+DEN00,DEN00,,,Empower Field at Mile High,US,CO,outdoors,
+DEN99,DEN99,,,Mile High Stadium,US,CO,outdoors,Demolished 2002.
+DET00,DET00,,,Ford Field,US,MI,dome,
+DET99,DET99,,,Pontiac Silverdome,US,MI,dome,Demolished 2017-2018.
+DUB00,DUB00,,,Croke Park,IE,,outdoors,stadium_id not in nflverse; created by nflweatheR for 2025_04_MIN_PIT (see game_venue_overrides).
+FRA00,FRA00,,,Deutsche Bank Park,DE,,outdoors,Deutsche Bank Park (Frankfurt).
+GER00,GER00,,,Allianz Arena,DE,,outdoors,Munich.
+GNB00,GNB00,,,Lambeau Field,US,WI,outdoors,
+HOU00,HOU00,,,NRG Stadium,US,TX,retractable,nflverse labels some 2026 games 'Reliant Stadium' (old name).
+IND00,IND00,,,Lucas Oil Stadium,US,IN,retractable,
+IND99,IND99,,,RCA Dome,US,IN,dome,Demolished 2008.
+JAX00,JAX00,,,EverBank Stadium,US,FL,outdoors,
+KAN00,KAN00,,,Arrowhead Stadium,US,MO,outdoors,
+LAX01,LAX01,,,SoFi Stadium,US,CA,canopy,Fixed translucent roof canopy with open sides; nflverse roof = dome.
+LAX97,LAX97,,,Dignity Health Sports Park,US,CA,outdoors,StubHub Center (Chargers 2017-2019).
+LAX99,LAX99,,,Los Angeles Memorial Coliseum,US,CA,outdoors,
+LON00,LON00,,,Wembley Stadium,GB,,outdoors,
+LON01,LON01,,,Twickenham Stadium,GB,,outdoors,
+LON02,LON02,,,Tottenham Hotspur Stadium,GB,,outdoors,
+MAD01,MAD01,,,Santiago Bernabéu Stadium,ES,,retractable,
+MEL00,MEL00,,,Melbourne Cricket Ground,AU,,outdoors,nflverse roof = dome.
+MEX00,MEX00,,,Estadio Azteca,MX,,outdoors,Renamed Estadio Banorte.
+MIA00,MIA00,,,Hard Rock Stadium,US,FL,outdoors,Canopy over the stands since 2016; field open.
+MIN00,MIN00,,,Hubert H. Humphrey Metrodome,US,MN,dome,Demolished 2014.
+MIN01,MIN01,,,U.S. Bank Stadium,US,MN,dome,
+MIN98,MIN98,,,Huntington Bank Stadium,US,MN,outdoors,TCF Bank Stadium (Vikings 2014-2015 and late 2010 after the Metrodome roof collapse).
+MUN01,MUN01,,,Allianz Arena,DE,,outdoors,Same venue as GER00 under a second nflverse stadium_id; nflverse roof = dome.
+NAS00,NAS00,,,Nissan Stadium (Nashville),US,TN,outdoors,
+NOR00,NOR00,,,Caesars Superdome,US,LA,dome,
+NYC00,NYC00,,,Giants Stadium,US,NJ,outdoors,Demolished 2010.
+NYC01,NYC01,,,MetLife Stadium,US,NJ,outdoors,
+OAK00,OAK00,,,Oakland Coliseum,US,CA,outdoors,Multi-purpose (baseball) venue.
+PAR00,PAR00,,,Stade de France,FR,,outdoors,Roof over the stands only; nflverse roof = dome.
+PHI00,PHI00,,,Lincoln Financial Field,US,PA,outdoors,
+PHI99,PHI99,,,Veterans Stadium,US,PA,outdoors,Demolished 2004.
+PHO00,PHO00,,,State Farm Stadium,US,AZ,retractable,
+PHO99,PHO99,,,Sun Devil Stadium,US,AZ,outdoors,
+PIT00,PIT00,,,Acrisure Stadium,US,PA,outdoors,
+PIT99,PIT99,,,Three Rivers Stadium,US,PA,outdoors,Demolished 2001.
+RIO00,RIO00,,,Maracanã Stadium,BR,,outdoors,Roof over the stands only; nflverse roof = open.
+SAN00,SAN00,,,Alamodome,US,TX,dome,Saints home games 2005.
+SAO00,SAO00,,,Neo Química Arena,BR,,outdoors,Arena Corinthians (Sao Paulo).
+SDG00,SDG00,,,San Diego Stadium,US,CA,outdoors,Qualcomm Stadium; demolished 2020-2021.
+SEA00,SEA00,,,Lumen Field,US,WA,outdoors,
+SEA98,SEA98,,,Kingdome,US,WA,dome,Demolished 2000.
+SEA99,SEA99,,,Husky Stadium,US,WA,outdoors,Seahawks 2000-2001; renovated 2011-2013.
+SFO00,SFO00,,,Candlestick Park,US,CA,outdoors,Multi-purpose; demolished 2015. Bayshore site.
+SFO01,SFO01,,,Levi's Stadium,US,CA,outdoors,
+STL00,STL00,,,The Dome at America's Center,US,MO,dome,
+TAM00,TAM00,,,Raymond James Stadium,US,FL,outdoors,
+VEG00,VEG00,,,Allegiant Stadium,US,NV,dome,
+WAS00,WAS00,,,Northwest Stadium,US,MD,outdoors,

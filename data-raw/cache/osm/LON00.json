@@ -1,0 +1,147 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T16:51:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 116539074,
+  "bounds": {
+    "minlat": 51.5556501,
+    "minlon": -0.2803944,
+    "maxlat": 51.5562758,
+    "maxlon": -0.2787361
+  },
+  "geometry": [
+    { "lat": 51.5562720, "lon": -0.2803944 },
+    { "lat": 51.5556501, "lon": -0.2803907 },
+    { "lat": 51.5556539, "lon": -0.2787361 },
+    { "lat": 51.5562758, "lon": -0.2787398 },
+    { "lat": 51.5562720, "lon": -0.2803944 }
+  ],
+  "tags": {
+    "access": "private",
+    "layer": "4",
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "grass",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 542239036,
+  "bounds": {
+    "minlat": 51.5537418,
+    "minlon": -0.2769194,
+    "maxlat": 51.5539510,
+    "maxlon": -0.2764818
+  },
+  "geometry": [
+    { "lat": 51.5539052, "lon": -0.2769194 },
+    { "lat": 51.5539510, "lon": -0.2765318 },
+    { "lat": 51.5537875, "lon": -0.2764818 },
+    { "lat": 51.5537650, "lon": -0.2766728 },
+    { "lat": 51.5537418, "lon": -0.2768694 },
+    { "lat": 51.5539052, "lon": -0.2769194 }
+  ],
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 963689379,
+  "bounds": {
+    "minlat": 51.5569515,
+    "minlon": -0.2774399,
+    "maxlat": 51.5572897,
+    "maxlon": -0.2768989
+  },
+  "geometry": [
+    { "lat": 51.5572897, "lon": -0.2772499 },
+    { "lat": 51.5571736, "lon": -0.2774399 },
+    { "lat": 51.5569515, "lon": -0.2770889 },
+    { "lat": 51.5570676, "lon": -0.2768989 },
+    { "lat": 51.5572897, "lon": -0.2772499 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1543187516,
+  "bounds": {
+    "minlat": 51.5563131,
+    "minlon": -0.2827401,
+    "maxlat": 51.5565138,
+    "maxlon": -0.2825223
+  },
+  "geometry": [
+    { "lat": 51.5563131, "lon": -0.2825794 },
+    { "lat": 51.5563335, "lon": -0.2827401 },
+    { "lat": 51.5565138, "lon": -0.2826809 },
+    { "lat": 51.5564937, "lon": -0.2825223 },
+    { "lat": 51.5563809, "lon": -0.2825580 },
+    { "lat": 51.5563131, "lon": -0.2825794 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "padel"
+  }
+},
+{
+  "type": "way",
+  "id": 1543187517,
+  "bounds": {
+    "minlat": 51.5563603,
+    "minlon": -0.2825580,
+    "maxlat": 51.5565702,
+    "maxlon": -0.2823299
+  },
+  "geometry": [
+    { "lat": 51.5563809, "lon": -0.2825580 },
+    { "lat": 51.5563603, "lon": -0.2823889 },
+    { "lat": 51.5565499, "lon": -0.2823299 },
+    { "lat": 51.5565702, "lon": -0.2824984 },
+    { "lat": 51.5564937, "lon": -0.2825223 },
+    { "lat": 51.5563809, "lon": -0.2825580 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "padel"
+  }
+},
+{
+  "type": "way",
+  "id": 1543187518,
+  "bounds": {
+    "minlat": 51.5561730,
+    "minlon": -0.2826171,
+    "maxlat": 51.5563809,
+    "maxlon": -0.2823889
+  },
+  "geometry": [
+    { "lat": 51.5563809, "lon": -0.2825580 },
+    { "lat": 51.5563131, "lon": -0.2825794 },
+    { "lat": 51.5561936, "lon": -0.2826171 },
+    { "lat": 51.5561730, "lon": -0.2824479 },
+    { "lat": 51.5563603, "lon": -0.2823889 },
+    { "lat": 51.5563809, "lon": -0.2825580 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "sport": "padel"
+  }
+}
+
+  ]
+}
+
