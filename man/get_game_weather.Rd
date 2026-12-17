@@ -4,7 +4,7 @@
 \alias{get_game_weather}
 \title{Minute-by-minute weather for whole games}
 \usage{
-get_game_weather(games, max_offset_min = 2, max_station_dist_mi = 25, cache = TRUE, progress = interactive())
+get_game_weather(games, max_offset_min = 2, max_station_dist_mi = 25, qc = TRUE, cache = TRUE, progress = interactive())
 }
 \arguments{
 \item{games}{A data frame with one row per game and the columns
@@ -16,6 +16,8 @@ get_game_weather(games, max_offset_min = 2, max_station_dist_mi = 25, cache = TR
 \item{max_offset_min}{Largest gap, in minutes, between the snap minute
   and the observation used for a field.}
 \item{max_station_dist_mi}{Largest station distance for backup stations.}
+\item{qc}{Apply the quality-control checks (see Details). \code{FALSE} gives
+  the values exactly as IEM serves them.}
 \item{cache}{Use the on-disk cache.}
 \item{progress}{Show a progress bar.
 }
@@ -28,9 +30,10 @@ would use. The station is judged on kickoff to kickoff + 3.5 h.
 \value{
 A tibble with one row per game and minute: \code{game_id},
   \code{stadium_id}, \code{wx_station}, \code{wx_station_dist_mi}, \code{wx_exposed},
-  \code{obs_time_utc}, \code{minutes_from_kickoff}, and the weather fields of
-  \code{\link[=add_weather]{add_weather()}} plus \code{visibility_coeff}. Games out of scope or without
-  data have no rows.
+  \code{obs_time_utc}, \code{minutes_from_kickoff}, the weather fields of
+  \code{\link[=add_weather]{add_weather()}} plus \code{visibility_coeff}, and \code{wx_qc} (the
+  quality-control checks that failed in that minute; see
+  \code{\link[=add_weather]{add_weather()}}). Games out of scope or without data have no rows.
 }
 \examples{
 \dontrun{

@@ -1,0 +1,39 @@
+Windows: 2729  station-minutes: 932602 
+
+== Wind: 2-min average minus peak gust of this and the previous minute (kt)
+
+ (-Inf,0]     (0,1]     (1,2]     (2,3]     (3,5]    (5,10]   (10,20] (20, Inf] 
+   846145        34        25        15        33       100       178       979 
+
+== Temperature: one-minute spike size (F)
+
+  (-1,0]    (0,1]    (1,2]    (2,4]    (4,6]    (6,8]   (8,10]  (10,15] 
+  856703    74712      965       75        9       12       14       19 
+ (15,20] (20,Inf] 
+       6       87 
+
+== Dew point: one-minute spike size (F)
+
+  (-1,0]    (0,1]    (1,2]    (2,4]    (4,6]    (6,8]   (8,10]  (10,15] 
+  856242    74451     1653      164       14        1        0        0 
+ (15,20] (20,Inf] 
+       0       77 
+
+== Snow minutes by wet-bulb temperature (F)
+
+(-Inf,32]   (32,34]   (34,35]   (35,36] (36,37.4] (37.4,39]   (39,41]   (41,45] 
+     8080      1317        28         6        32       118       251       191 
+  (45,60] (60, Inf] 
+     2183       748 
+
+== One-minute spikes per window (temperature): 30 window(s) with 1; 1 window(s) with 2; 1 window(s) with 3; 1 window(s) with 4; 1 window(s) with 73 
+== One-minute spikes per window (dew point): 4 window(s) with 1; 1 window(s) with 3; 1 window(s) with 70 
+
+== Minutes flagged by each check
+wind_avg_above_gust    1290 minutes,   10 windows; stations: KTEB 1287, KGRB 3
+temp_spike              112 minutes,   34 windows; stations: KPHL 77, KTPA 5, KBKL 4, KHWO 4, KDCA 3, KGRB 3, KOWD 3, KAPA 2
+dewpoint_spike           77 minutes,    6 windows; stations: KPHL 70, KHWO 3, KTPA 3, KHOU 1
+temp_unreliable         260 minutes,    1 windows; stations: KPHL 260
+dewpoint_unreliable     270 minutes,    1 windows; stations: KPHL 270
+dewpoint_above_temp    1107 minutes,   29 windows; stations: KTEB 368, KBFI 227, KOJC 216, KMKC 168, KCVG 41, KBWI 17, KLXT 12, KLUK 11
+snow_too_warm          3491 minutes,  151 windows; stations: KBUF 577, KOWD 416, KBKL 321, KFTY 305, KGKY 262, KLUK 240, KCQT 196, KSJC 180

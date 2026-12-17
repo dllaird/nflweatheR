@@ -4,7 +4,7 @@
 \alias{add_weather}
 \title{Add weather at the snap to nflverse play-by-play}
 \usage{
-add_weather(pbp, max_offset_min = 2, max_station_dist_mi = 25, indoor = c("flag", "na"), extra = FALSE, cache = TRUE, progress = interactive())
+add_weather(pbp, max_offset_min = 2, max_station_dist_mi = 25, indoor = c("flag", "na"), extra = FALSE, qc = TRUE, cache = TRUE, progress = interactive())
 }
 \arguments{
 \item{pbp}{nflverse play-by-play (e.g. from \code{nflreadr::load_pbp()}). It
@@ -22,6 +22,8 @@ add_weather(pbp, max_offset_min = 2, max_station_dist_mi = 25, indoor = c("flag"
   of those minutes are missing), \code{visibility_coeff} (raw ASOS extinction
   coefficient) and the field-relative wind \code{wind_field_angle_deg},
   \code{wind_along_mph}, \code{wind_cross_mph} (see \code{\link[=wind_field_components]{wind_field_components()}}).}
+\item{qc}{Apply the quality-control checks (see Details). \code{FALSE} gives
+  the values exactly as IEM serves them.}
 \item{cache}{Use the on-disk cache.}
 \item{progress}{Show a progress bar.
 }
@@ -48,6 +50,29 @@ the snap's UTC minute, or else the nearest minute within
 before later). The station is chosen per game: the primary station, or
 else the first backup within \code{max_station_dist_mi} with wind and
 temperature for at least half the game's snaps.
+
+\strong{Quality control} (\code{qc = TRUE}). Values that cannot be physically real
+are removed before matching, so the field falls back to the nearest
+good minute (and a station whose wind or temperature fails for most of a
+game is passed over for a backup). Only impossible values are removed;
+real fast changes such as fronts and rain-cooled gusts are kept:
+\itemize{
+\item \code{wind_avg_above_gust}: the 2-minute average wind exceeds the peak
+5-second wind of the two minutes it covers by more than 3 kt (a faulty
+anemometer). All wind fields of that minute are dropped.
+\item \code{temp_spike}, \code{dewpoint_spike}: a reading more than 10 F away from both
+neighbouring readings, in the same direction (a one-minute glitch).
+\item \code{temp_unreliable}, \code{dewpoint_unreliable}: 10 or more such spikes in
+the game's window, so the sensor is failing; the field is dropped for
+the whole window.
+\item \code{dewpoint_above_temp}: dew point more than 1 F above the temperature.
+Both are dropped.
+\item \code{snow_too_warm}: snow reported at a wet-bulb temperature above 3 C
+(37.4 F). The type becomes \code{"unknown"}.
+}
+
+The thresholds and the evidence for them are in
+\code{system.file("validation", "qc_check.md", package = "nflweatheR")}.
 }
 \value{
 \code{pbp} with the same rows in the same order and all its columns,
@@ -63,9 +88,7 @@ temperature for at least half the game's snaps.
   \item{precip_type}{Decoded precipitation identifier.}
   \item{precip_in}{Precipitation in that minute, inches.}
   \item{pressure_inhg}{Station pressure (ASOS sensor-pair rule).}
-  \item{temp_f, dewpoint_f}{Temperature and dew point. Both are \code{NA}
-    when the dew point exceeds the temperature by more than 1 F (a sensor
-    fault).}
+  \item{temp_f, dewpoint_f}{Temperature and dew point.}
   \item{rel_humidity_pct, wind_chill_f}{Derived, see
     \code{\link[=rel_humidity_pct]{rel_humidity_pct()}} and \code{\link[=wind_chill_f]{wind_chill_f()}}.}
   \item{wx_obs_time_utc}{The snap minute (UTC) that was matched.}
@@ -75,6 +98,10 @@ temperature for at least half the game's snaps.
   \item{wx_exposed}{\code{TRUE} if the field was open to the weather,
     \code{FALSE} under a roof, \code{NA} if unknown.}
   \item{wx_time_estimated}{\code{TRUE} if the snap time was estimated.}
+  \item{wx_qc}{Quality-control checks that failed in the snap minute,
+    separated by \code{;} (\code{"none"} if all passed). The affected fields then
+    come from the nearest good minute. \code{NA} when no weather was attached,
+    no observation exists for that minute, or \code{qc = FALSE}.}
   }
 }
 \seealso{

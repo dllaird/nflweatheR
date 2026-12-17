@@ -7,7 +7,7 @@ weather_cols <- c(
   "dewpoint_f", "rel_humidity_pct", "wind_chill_f"
 )
 bookkeeping_cols <- c("wx_obs_time_utc", "wx_time_offset_min", "wx_source",
-                      "wx_exposed", "wx_time_estimated")
+                      "wx_exposed", "wx_time_estimated", "wx_qc")
 extra_cols <- c("precip_15min_in", "precip_60min_in", "visibility_coeff",
                 "wind_field_angle_deg", "wind_along_mph", "wind_cross_mph")
 
@@ -22,11 +22,23 @@ pbp_required <- c("game_id", "play_id", "season", "game_date", "qtr",
                   "time_of_day", "stadium_id", "roof")
 
 # Raw IEM rows -> one row per minute in [start, end), units converted.
-convert_obs <- function(obs, start, end) {
+# With qc = TRUE the plausibility checks of qc.R are applied first, and
+# `wx_qc` names the checks that fired in each minute (NA for minutes with no
+# observation, and for every minute when qc = FALSE).
+convert_obs <- function(obs, start, end, qc = TRUE) {
   mins <- seq(as.numeric(start), as.numeric(end) - 60, by = 60)
   out <- tibble::tibble(obs_time_utc = as.POSIXct(mins, tz = "UTC"))
   i <- match(mins, as.numeric(obs$obs_time_utc))
-  pick <- function(v) obs[[v]][i]
+  raw <- lapply(stats::setNames(nm = iem_vars), function(v) obs[[v]][i])
+  qc_flags <- rep(NA_character_, length(mins))
+  warm_snow <- rep(FALSE, length(mins))
+  if (qc) {
+    q <- qc_raw(raw)
+    raw <- q$raw
+    qc_flags <- ifelse(is.na(i), NA_character_, q$flags)
+    warm_snow <- q$snow_too_warm
+  }
+  pick <- function(v) raw[[v]]
   pres <- asos_pressure(pick("pres1"), pick("pres2"), pick("pres3"))
   out$visibility_coeff <- pick("vis1_coeff")
   out$visibility_mi <- asos_visibility_mi(out$visibility_coeff,
@@ -36,18 +48,12 @@ convert_obs <- function(obs, start, end) {
   out$wind_gust_dir_deg <- pick("gust_drct")
   out$wind_gust_mph <- knots_to_mph(pick("gust_sknt"))
   out$precip_type <- decode_ptype(pick("ptype"))
+  out$precip_type[warm_snow] <- "unknown"
   out$precip_in <- pick("precip")
   out$pressure_inhg <- pres$pressure_inhg
   out$temp_f <- pick("tmpf")
   out$dewpoint_f <- pick("dwpf")
-  # Quality control: a dew point above the temperature is physically
-  # impossible (beyond 1 F of rounding); one sensor is faulty and it is not
-  # known which, so both are dropped. Seen in 11 of 2,315 games, 2016-2025
-  # (e.g. KTEB 2019-12-01: -11 F with a 2 F dew point).
-  bad <- !is.na(out$temp_f) & !is.na(out$dewpoint_f) &
-    out$dewpoint_f > out$temp_f + 1
-  out$temp_f[bad] <- NA
-  out$dewpoint_f[bad] <- NA
+  out$wx_qc <- qc_flags
   out
 }
 
@@ -85,13 +91,14 @@ station_score <- function(wx, target, max_off) {
 # Pick the station for one game: the first in search order whose window
 # gives wind speed and temperature for at least half the target minutes;
 # otherwise the station with the most matches. Returns NULL if none.
-choose_station <- function(stations, start, end, target, max_off, cache) {
+choose_station <- function(stations, start, end, target, max_off, cache,
+                           qc = TRUE) {
   best <- NULL
   best_score <- 0
   for (j in seq_len(nrow(stations))) {
     obs <- iem_fetch(stations$icao[j], start, end, cache = cache)
     if (is.null(obs) || !nrow(obs)) next
-    wx <- convert_obs(obs, start, end)
+    wx <- convert_obs(obs, start, end, qc = qc)
     sc <- station_score(wx, target, max_off)
     cand <- list(icao = stations$icao[j], dist_mi = stations$dist_mi[j],
                  wx = wx)
@@ -158,6 +165,27 @@ exposed <- function(roof, roof_type) {
 #' else the first backup within `max_station_dist_mi` with wind and
 #' temperature for at least half the game's snaps.
 #'
+#' **Quality control** (`qc = TRUE`). Values that cannot be physically real
+#' are removed before matching, so the field falls back to the nearest
+#' good minute (and a station whose wind or temperature fails for most of a
+#' game is passed over for a backup). Only impossible values are removed;
+#' real fast changes such as fronts and rain-cooled gusts are kept:
+#' * `wind_avg_above_gust`: the 2-minute average wind exceeds the peak
+#'   5-second wind of the two minutes it covers by more than 3 kt (a faulty
+#'   anemometer). All wind fields of that minute are dropped.
+#' * `temp_spike`, `dewpoint_spike`: a reading more than 10 F away from both
+#'   neighbouring readings, in the same direction (a one-minute glitch).
+#' * `temp_unreliable`, `dewpoint_unreliable`: 10 or more such spikes in
+#'   the game's window, so the sensor is failing; the field is dropped for
+#'   the whole window.
+#' * `dewpoint_above_temp`: dew point more than 1 F above the temperature.
+#'   Both are dropped.
+#' * `snow_too_warm`: snow reported at a wet-bulb temperature above 3 C
+#'   (37.4 F). The type becomes `"unknown"`.
+#'
+#' The thresholds and the evidence for them are in
+#' `system.file("validation", "qc_check.md", package = "nflweatheR")`.
+#'
 #' @param pbp nflverse play-by-play (e.g. from `nflreadr::load_pbp()`). It
 #'   must have the columns `game_id`, `play_id`, `season`, `game_date`,
 #'   `qtr`, `game_seconds_remaining`, `quarter_seconds_remaining`,
@@ -173,6 +201,8 @@ exposed <- function(roof, roof_type) {
 #'   of those minutes are missing), `visibility_coeff` (raw ASOS extinction
 #'   coefficient) and the field-relative wind `wind_field_angle_deg`,
 #'   `wind_along_mph`, `wind_cross_mph` (see [wind_field_components()]).
+#' @param qc Apply the quality-control checks (see Details). `FALSE` gives
+#'   the values exactly as IEM serves them.
 #' @param cache Use the on-disk cache.
 #' @param progress Show a progress bar.
 #'
@@ -189,9 +219,7 @@ exposed <- function(roof, roof_type) {
 #'   \item{precip_type}{Decoded precipitation identifier.}
 #'   \item{precip_in}{Precipitation in that minute, inches.}
 #'   \item{pressure_inhg}{Station pressure (ASOS sensor-pair rule).}
-#'   \item{temp_f, dewpoint_f}{Temperature and dew point. Both are `NA`
-#'     when the dew point exceeds the temperature by more than 1 F (a sensor
-#'     fault).}
+#'   \item{temp_f, dewpoint_f}{Temperature and dew point.}
 #'   \item{rel_humidity_pct, wind_chill_f}{Derived, see
 #'     [rel_humidity_pct()] and [wind_chill_f()].}
 #'   \item{wx_obs_time_utc}{The snap minute (UTC) that was matched.}
@@ -201,6 +229,10 @@ exposed <- function(roof, roof_type) {
 #'   \item{wx_exposed}{`TRUE` if the field was open to the weather,
 #'     `FALSE` under a roof, `NA` if unknown.}
 #'   \item{wx_time_estimated}{`TRUE` if the snap time was estimated.}
+#'   \item{wx_qc}{Quality-control checks that failed in the snap minute,
+#'     separated by `;` (`"none"` if all passed). The affected fields then
+#'     come from the nearest good minute. `NA` when no weather was attached,
+#'     no observation exists for that minute, or `qc = FALSE`.}
 #'   }
 #' @seealso [get_game_weather()], [nfl_stadiums], [asos_stations()]
 #' @export
@@ -211,7 +243,7 @@ exposed <- function(roof, roof_type) {
 #' }
 add_weather <- function(pbp, max_offset_min = 2, max_station_dist_mi = 25,
                         indoor = c("flag", "na"), extra = FALSE,
-                        cache = TRUE, progress = interactive()) {
+                        qc = TRUE, cache = TRUE, progress = interactive()) {
   indoor <- match.arg(indoor)
   if (!is.data.frame(pbp)) cli::cli_abort("{.arg pbp} must be a data frame.")
   miss <- setdiff(pbp_required, names(pbp))
@@ -219,7 +251,7 @@ add_weather <- function(pbp, max_offset_min = 2, max_station_dist_mi = 25,
     cli::cli_abort("{.arg pbp} is missing column{?s} {.field {miss}}.")
   }
   stopifnot(is.numeric(max_offset_min), max_offset_min >= 0,
-            is.numeric(max_station_dist_mi))
+            is.numeric(max_station_dist_mi), isTRUE(qc) || isFALSE(qc))
   max_off <- as.integer(max_offset_min)
   new <- c(weather_cols, bookkeeping_cols, if (extra) extra_cols)
   clash <- intersect(new, names(pbp))
@@ -278,7 +310,7 @@ add_weather <- function(pbp, max_offset_min = 2, max_station_dist_mi = 25,
                            stations$dist_mi <= max_station_dist_mi, ]
     if (!nrow(stations)) next
     pick <- choose_station(stations, win[1], win[2], tgt[!is.na(tgt)],
-                           max_off, cache)
+                           max_off, cache, qc = qc)
     if (is.null(pick)) next
     out$wx_station[r] <- pick$icao
     out$wx_station_dist_mi[r] <- pick$dist_mi
@@ -292,6 +324,8 @@ add_weather <- function(pbp, max_offset_min = 2, max_station_dist_mi = 25,
       }
     }
     out$wx_time_offset_min[r] <- worst
+    pos <- (tgt - as.numeric(pick$wx$obs_time_utc[1])) / 60 + 1
+    out$wx_qc[r] <- pick$wx$wx_qc[pos]
     if (extra) {
       out$visibility_coeff[r] <- match_field(pick$wx, "visibility_coeff",
                                              tgt, max_off)$value
@@ -313,7 +347,7 @@ add_weather <- function(pbp, max_offset_min = 2, max_station_dist_mi = 25,
   if (indoor == "na") {
     under <- out$wx_exposed %in% FALSE
     for (f in c(setdiff(weather_cols, "stadium_orientation_deg"),
-                "wx_source", "wx_time_offset_min",
+                "wx_source", "wx_time_offset_min", "wx_qc",
                 if (extra) extra_cols)) {
       out[[f]][under] <- NA
     }
@@ -370,7 +404,8 @@ empty_weather <- function(n, extra) {
     wx_time_offset_min = rep(NA_integer_, n),
     wx_source = rep(NA_character_, n),
     wx_exposed = rep(NA, n),
-    wx_time_estimated = rep(NA, n)
+    wx_time_estimated = rep(NA, n),
+    wx_qc = rep(NA_character_, n)
   )
   if (extra) {
     out$precip_15min_in <- rep(NA_real_, n)
@@ -403,9 +438,10 @@ bind_weather <- function(pbp, out) {
 #' @inheritParams add_weather
 #' @return A tibble with one row per game and minute: `game_id`,
 #'   `stadium_id`, `wx_station`, `wx_station_dist_mi`, `wx_exposed`,
-#'   `obs_time_utc`, `minutes_from_kickoff`, and the weather fields of
-#'   [add_weather()] plus `visibility_coeff`. Games out of scope or without
-#'   data have no rows.
+#'   `obs_time_utc`, `minutes_from_kickoff`, the weather fields of
+#'   [add_weather()] plus `visibility_coeff`, and `wx_qc` (the
+#'   quality-control checks that failed in that minute; see
+#'   [add_weather()]). Games out of scope or without data have no rows.
 #' @export
 #' @examples
 #' \dontrun{
@@ -413,8 +449,8 @@ bind_weather <- function(pbp, out) {
 #' get_game_weather(sched[sched$game_id == "2023_15_DEN_DET", ])
 #' }
 get_game_weather <- function(games, max_offset_min = 2,
-                             max_station_dist_mi = 25, cache = TRUE,
-                             progress = interactive()) {
+                             max_station_dist_mi = 25, qc = TRUE,
+                             cache = TRUE, progress = interactive()) {
   if (!is.data.frame(games)) {
     cli::cli_abort("{.arg games} must be a data frame.")
   }
@@ -455,7 +491,8 @@ get_game_weather <- function(games, max_offset_min = 2,
                            stations$dist_mi <= max_station_dist_mi, ]
     if (!nrow(stations)) next
     pick <- choose_station(stations, start, end,
-                           seq(k, k + 210 * 60, by = 60), max_off, cache)
+                           seq(k, k + 210 * 60, by = 60), max_off, cache,
+                           qc = qc)
     if (is.null(pick)) next
     wx <- pick$wx
     wx$rel_humidity_pct <- rel_humidity_pct(wx$temp_f, wx$dewpoint_f)
@@ -469,7 +506,8 @@ get_game_weather <- function(games, max_offset_min = 2,
       wx[, c("obs_time_utc", "visibility_mi", "visibility_coeff",
              "wind_dir_deg", "wind_speed_mph", "wind_gust_dir_deg",
              "wind_gust_mph", "precip_type", "precip_in", "pressure_inhg",
-             "temp_f", "dewpoint_f", "rel_humidity_pct", "wind_chill_f")]
+             "temp_f", "dewpoint_f", "rel_humidity_pct", "wind_chill_f",
+             "wx_qc")]
     )
   }
   if (progress) cli::cli_progress_done(id = pb)

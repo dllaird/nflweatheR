@@ -53,6 +53,21 @@ what would settle it.
   mostly when the METAR reports no precipitation (validation report,
   section D). They are decoded as "unknown", not as precipitation.
 * To settle it: read raw NCEI page-2 files for minutes with these codes.
+* Snow codes at a wet-bulb temperature above 3 C (37.4 F) are recoded to
+  "unknown" by the `snow_too_warm` check (`inst/validation/qc_check.md`).
+  False snow codes in the 35-37.4 F band are deliberately kept. METAR
+  showed no snow in the four such windows checked, but real wet snow also
+  falls there.
+
+### 14. Quality-control thresholds
+The checks (`R/qc.R`, `inst/validation/qc_check.md`) only remove values
+that cannot be physically real. Open points:
+* Multi-minute faults are not caught. Example: KDVT 2023-12-17 swings
+  86-99 F in 5-minute cycles.
+* The wind check needs the gust. A faulty minute with no gust reported is
+  kept.
+* To revisit: a cross-station check (primary vs backup) would catch slow
+  sensor drift, which no single-station rule can.
 
 ### 12. Matching minute vs averaging window
 The snap is matched to the observation labelled with the snap's UTC

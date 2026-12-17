@@ -33,7 +33,7 @@ are added at the end:
 - **Venue and station:** `stadium_orientation_deg`, `wx_station`,
   `wx_station_dist_mi`
 - **Bookkeeping:** `wx_obs_time_utc`, `wx_time_offset_min`, `wx_source`,
-  `wx_exposed`, `wx_time_estimated`
+  `wx_exposed`, `wx_time_estimated`, `wx_qc`
 
 `add_weather(pbp, extra = TRUE)` also adds rainfall over the previous 15
 and 60 minutes, and the wind relative to the field.
@@ -44,6 +44,39 @@ For a minute-by-minute weather series covering a whole game:
 sched <- nflreadr::load_schedules(2023)
 get_game_weather(sched[sched$game_id == "2023_15_DEN_DET", ])
 ```
+
+## Quality control
+
+Airport sensors sometimes fail: an anemometer reading 120 mph while its
+gusts read 7 mph, a thermometer reading 3 F for one minute in the middle
+of a 63 F afternoon, or "snow" at 85 F. By default (`qc = TRUE`) these
+values are removed before matching, and the field falls back to the
+nearest good minute within `max_offset_min`. If a station fails for most
+of a game, the game moves to the venue's backup station.
+
+Each check tests a physical limit. Real fast changes, such as a front
+dropping the temperature 20 F in a few minutes, a rain-cooled dip or a
+wind dying off, are never removed.
+
+| `wx_qc` value | Removed when | Removes |
+|---|---|---|
+| `wind_avg_above_gust` | The 2-minute average wind is more than 3 kt above the peak gust of the two minutes it averages | All wind fields of that minute |
+| `temp_spike`, `dewpoint_spike` | One reading is more than 10 F away from both neighbouring readings, in the same direction | That reading |
+| `temp_unreliable`, `dewpoint_unreliable` | 10 or more such spikes occur in one game's window (a failing sensor) | The field for the whole game window |
+| `dewpoint_above_temp` | The dew point is more than 1 F above the temperature | Both values |
+| `snow_too_warm` | Snow is reported at a wet-bulb temperature above 37.4 F (3 C) | The snow type becomes `"unknown"` |
+
+`wx_qc` lists the checks that failed at the snap minute, separated by `;`
+(`"none"` if all passed). It is `NA` where no observation exists. To get
+the data exactly as the source serves it:
+
+```r
+add_weather(pbp, qc = FALSE)
+```
+
+The thresholds were calibrated on 932,602 station-minutes from 2016-2025.
+The evidence for each, including what is deliberately kept, is in
+`inst/validation/qc_check.md`.
 
 ## What is covered
 

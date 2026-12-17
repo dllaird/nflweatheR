@@ -40,7 +40,7 @@ adds the snap-time weather and some bookkeeping columns:
 ```{r, eval = FALSE}
 pbp[, c("desc", "wx_obs_time_utc", "temp_f", "wind_speed_mph",
         "wind_gust_mph", "precip_type", "visibility_mi", "wx_station",
-        "wx_time_offset_min", "wx_exposed", "wx_time_estimated")]
+        "wx_time_offset_min", "wx_exposed", "wx_time_estimated", "wx_qc")]
 ```
 
 * `wx_station` is the ASOS station used; `wx_station_dist_mi` is its
@@ -49,6 +49,11 @@ pbp[, c("desc", "wx_obs_time_utc", "temp_f", "wind_speed_mph",
 * Each field is matched to the snap's UTC minute. If that minute is
   missing, the nearest minute within `max_offset_min` (default 2) that has
   a value is used, and `wx_time_offset_min` records the largest offset.
+* Values that cannot be physically real (a faulty anemometer, one-minute
+  temperature spikes, snow at temperatures too warm for it) are removed
+  first, and the field falls back to the nearest good minute. `wx_qc` lists
+  the checks that failed at the snap minute (`"none"` if all passed); use
+  `qc = FALSE` for the raw values.
 * `wx_exposed` is `FALSE` under a closed retractable roof or SoFi
   Stadium's canopy. With `indoor = "na"` those plays get `NA` weather.
 * Domes, international venues and games before 2000 keep their rows with

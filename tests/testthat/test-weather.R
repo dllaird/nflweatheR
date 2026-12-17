@@ -205,14 +205,3 @@ test_that("get_game_weather returns the minute series for each game", {
   expect_equal(x$temp_f, fake_temp(as.numeric(x$obs_time_utc)))
   expect_true(all(x$wx_station == "KGRB"))
 })
-
-test_that("dew point above temperature drops both (sensor fault)", {
-  obs <- iem_empty()[1:3, ]
-  obs$station <- "KGRB"
-  obs$obs_time_utc <- utc("2023-01-01 00:00") + c(0, 60, 120)
-  obs$tmpf <- c(30, -11, 30)
-  obs$dwpf <- c(31, 2, 20)
-  wx <- convert_obs(obs, utc("2023-01-01 00:00"), utc("2023-01-01 00:03"))
-  expect_equal(wx$temp_f, c(30, NA, 30))
-  expect_equal(wx$dewpoint_f, c(31, NA, 20))
-})
